@@ -1,1 +1,1 @@
-# CodeQLDemoSS
+# CodeQLDemo
